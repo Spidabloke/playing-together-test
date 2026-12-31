@@ -1,1 +1,5 @@
-
+let myCorg = corgio.create(SpriteKind.Player)
+myCorg.verticalMovement()
+myCorg.horizontalMovement()
+myCorg.cameraFollow()
+tiles.setCurrentTilemap(tilemap`level1`)
